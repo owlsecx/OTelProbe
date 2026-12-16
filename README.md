@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Version-1.0-cyan?style=flat-square"/>
 </p>
 
-> **OTelProbe** — OTelProbe — OwlSec security tool
+> **OTelProbe** — Telnet Security Audit Suite
 
 ---
 
